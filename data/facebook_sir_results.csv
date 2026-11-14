@@ -1,0 +1,6 @@
+method,mean_spread,std_spread
+Pagerank,3984.43,34.48
+Degree,3967.9,54.65
+Closeness,3965.74,57.06
+Betweenness,3965.35,55.58
+Node2Vec,3419.88,1360.0

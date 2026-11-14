@@ -1,0 +1,11 @@
+method_1,method_2,test,statistic,p_value,bonferroni_alpha,significant
+Degree,Betweenness,Mann-Whitney,4855.5,0.720784,0.005,False
+Degree,Closeness,Mann-Whitney,4899.5,0.804356,0.005,False
+Degree,Pagerank,Mann-Whitney,5148.5,0.713919,0.005,False
+Degree,Random,Mann-Whitney,4812.0,0.641931,0.005,False
+Betweenness,Closeness,Mann-Whitney,4972.5,0.946491,0.005,False
+Betweenness,Pagerank,Mann-Whitney,5263.5,0.513435,0.005,False
+Betweenness,Random,Mann-Whitney,4875.5,0.757297,0.005,False
+Closeness,Pagerank,Mann-Whitney,5252.5,0.532039,0.005,False
+Closeness,Random,Mann-Whitney,4932.0,0.86687,0.005,False
+Pagerank,Random,Mann-Whitney,4662.0,0.402044,0.005,False

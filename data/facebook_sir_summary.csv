@@ -1,0 +1,6 @@
+Method,Mean Spread,Std Dev,% Infected
+Pagerank,3984.78,24.56,98.66
+Degree,3964.95,52.3,98.17
+Closeness,3961.15,60.0,98.07
+Betweenness,3957.77,66.83,97.99
+Node2Vec,3503.71,1274.25,86.75

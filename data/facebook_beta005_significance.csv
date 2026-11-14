@@ -1,0 +1,7 @@
+method_1,method_2,test,statistic,p_value,bonferroni_alpha,significant
+Degree,Betweenness,Mann-Whitney,5265.5,0.51728,0.008333,False
+Degree,Closeness,Mann-Whitney,5457.0,0.264648,0.008333,False
+Degree,Pagerank,Mann-Whitney,3788.0,0.003072,0.008333,True
+Betweenness,Closeness,Mann-Whitney,5287.0,0.483867,0.008333,False
+Betweenness,Pagerank,Mann-Whitney,3446.0,0.000147,0.008333,True
+Closeness,Pagerank,Mann-Whitney,3522.5,0.000307,0.008333,True
